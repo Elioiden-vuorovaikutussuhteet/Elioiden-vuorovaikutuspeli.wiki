@@ -1,12 +1,12 @@
 Create .env file in server folder
 
-Create a session secret:
+Create a session secret: <br>
 node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
-
-Create a password hash (since it's dev the password shouldn't matter                 
+<br><br>
+Create a password hash: (since it's dev the password shouldn't matter            
 node -e "require('bcrypt').hash("passwordwithoutquotes".then(console.log)"
-
-.env content:
-SESSION_SECRET=secret
-ADMIN_PASSWORD_HASH=hash
+<br><br>
+.env content: <br>
+SESSION_SECRET=secret <br>
+ADMIN_PASSWORD_HASH=hash <br>
 NODE_ENV=development
