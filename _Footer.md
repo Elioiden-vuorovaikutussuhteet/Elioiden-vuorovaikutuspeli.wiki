@@ -9,7 +9,7 @@
 
 ---
 
-## Getting Started
+# Getting Started
 
 ## Running Eliopeli with Docker
 
