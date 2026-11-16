@@ -1,19 +1,17 @@
-#Biolink/Biogame/Friends or foes/Creatures game/Creatures link/Creature chaos
+## Biolink/Biogame/Friends or foes/Creatures game/Creatures link/Creature chaos
 
 
 ## Quick Links
 
 * [Getting Started](#getting-started)
 * [[Architecture|Architecture]]
-* [Development Environment](#development-environment)
 * [API Documentation](./API.md)
 
 ---
 
 ## Getting Started
-# Running Eliopeli with Docker
 
-# Running Eliopeli with Docker
+## Running Eliopeli with Docker
 
 ## 1. Install Docker
 
