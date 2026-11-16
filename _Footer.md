@@ -4,7 +4,7 @@
 ## Quick Links
 
 * [Getting Started](#getting-started)
-* [Architecture](#architecture)
+* [Architecture](/Architecture)
 * [Development Environment](#development-environment)
 * [API Documentation](./API.md)
 
