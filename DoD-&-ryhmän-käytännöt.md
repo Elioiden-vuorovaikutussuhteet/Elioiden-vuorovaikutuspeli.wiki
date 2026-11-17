@@ -16,6 +16,6 @@ Käytännöt
 - Docker compose käyttöön, mikäli tekee backend-taskeja
 - puheenjohtajan rooli: johtaa asiakastapaamista, fyysisen asialistan luonti ennen tapaamisia joka jaetaan ryhmälle päivää ennen, on ensisijaisesti vastuussa asiakaskommunikaatiosta (saa delegoida), asiakastapaamisten tilojen pyytäminen
 - demojan rooli: demoaa, säätää zoomyhteydet yms., kirjaa tapahtumat ylös, varaa tilat tapaamisiin
-- kirjurin rooli: asiakastapaamisen muistiinpanot, retro muistiinpanot
+- kirjurin rooli: asiakastapaamisen muistiinpanot, retro muistiinpanot, käytänteiden päivitys
 - daily scrum: Kolme kysymystä.  Ma-pe pakollinen iltaan mennessä, la & su vapaaehtoinen.
 - Dailyn yhteydessä Githubin taskien päivitys ja pull requestien tarkistus, mikäli ehtii
