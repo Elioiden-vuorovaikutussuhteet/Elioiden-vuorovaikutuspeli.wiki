@@ -18,3 +18,4 @@ Käytännöt
 - demojan rooli: demoaa, säätää zoomyhteydet yms., kirjaa tapahtumat ylös, varaa tilat tapaamisiin
 - kirjurin rooli: asiakastapaamisen muistiinpanot, retro muistiinpanot
 - daily scrum: Kolme kysymystä.  Ma-pe pakollinen iltaan mennessä, la & su vapaaehtoinen.
+- Dailyn yhteydessä Githubin taskien päivitys ja pull requestien tarkistus, mikäli ehtii
