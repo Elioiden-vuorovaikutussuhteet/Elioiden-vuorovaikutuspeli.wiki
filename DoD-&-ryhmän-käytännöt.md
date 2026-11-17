@@ -7,7 +7,7 @@ DoD
 - koodi englanniksi
 
 Käytännöt
-- aikataulut: TI 12-14 (lähi) ja TO 12-14. Voi muuttaa tarvittaessa
+- aikataulut: TI 12-14 (lähi) ja TO 16-18 oletuksena etätapaaminen. Voi muuttaa tarvittaessa
 - commitit englanniksi ja taskin numero committiin
 - taskit suomeksi käskymuodossa
 - koodin kommentointi tarpeen mukaan
