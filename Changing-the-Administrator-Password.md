@@ -80,8 +80,6 @@ oc auth can-i update secrets -n <PROJECT_NAME>
 
 ## 3. Environment reference (fill in)
 
-> ⚠️ **Maintainers: fill in this table** so future developers don't have to guess. Do **not** put passwords or hashes here.
-
 | Item | Staging | Production |
 |---|---|---|
 | OpenShift web console URL | `?` | `?` |
@@ -123,7 +121,7 @@ export DEPLOY="<deployment-name>"      # the deployment that consumes the Secret
    oc whoami --show-server
    ```
 
-> ✅ Always double-check that you're pointing at the **intended environment** before changing anything. Staging and production use different Secrets, and it's easy to mix them up.
+> Always double-check that you're pointing at the **intended environment** before changing anything. Staging and production use different Secrets, and it's easy to mix them up.
 
 ---
 
@@ -157,7 +155,7 @@ require('bcrypt').compare(process.env.CHECK_PW, process.env.HASH).then(ok => con
 unset CHECK_PW
 ```
 
-### ⚠️ Gotchas with bcrypt hashes
+### Gotchas with bcrypt hashes
 
 A bcrypt hash looks like `$2b$12$abcdef...` and contains **`$` characters**, which shells, YAML, and `docker-compose` can treat as variable references.
 
@@ -236,7 +234,7 @@ oc -n "$NS" rollout status dc/"$DEPLOY"
 > oc -n "$NS" get deploy -o yaml | grep -B5 -A5 "$SECRET"
 > ```
 
-### ⚠️ A restart may also pull a newer image
+### A restart may also pull a newer image
 
 When pods restart, OpenShift may pull the **current** image for the configured tag again (for example when `imagePullPolicy: Always`, or when the image stream tracks the tag):
 
