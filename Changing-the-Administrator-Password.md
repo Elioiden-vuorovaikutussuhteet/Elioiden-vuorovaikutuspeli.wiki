@@ -99,11 +99,6 @@ export KEY="ADMIN_PASSWORD_HASH"       # the key inside that Secret
 export DEPLOY="<deployment-name>"      # the deployment that consumes the Secret
 ```
 
-> **Note on naming:** the Secret and the key inside it may share the name `ADMIN_PASSWORD_HASH`. To see what's actually there:
-> ```bash
-> oc -n "$NS" describe secret "$SECRET"      # lists key names (not values)
-> ```
-
 ---
 
 ## 4. Step 1: Log in to OpenShift
