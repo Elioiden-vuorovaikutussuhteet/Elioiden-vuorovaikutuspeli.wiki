@@ -78,7 +78,7 @@ oc auth can-i update secrets -n <PROJECT_NAME>
 
 ---
 
-## 3. Environment reference (fill in)
+## 3. Environment reference
 
 | Item | Staging | Production |
 |---|---|---|
