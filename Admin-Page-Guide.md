@@ -1,0 +1,35 @@
+# Admin page
+A quick note:
+- Profiles are a set of configs, organisms and their relations that the game reads from the server on startup
+- The default profile is read-only, and no changes can be made to it
+
+## Creating a new profile
+If you want to make edits to the games configuration, you must first create a new profile. To do so, click the "ADD PROFILE" button on the top left of the screen. Below the profile selector appears a new field, where you can enter the name of the profile. By default, the profiles will be copies of the default profile. If you want to create a copy of a different profile, select that profile, click add profile, and check the "Clone Current" checkbox, to make a copy of that profile.
+
+Now that you have a new profile, make sure it is selected in the profile dropdown menu. If the profile is not the "Default" profile, you can now make changes to various config values and save them.
+
+To have your edits affect the game, make sure the profile you want to take effect is selected on the profile dropdown bar, and then press the "SET ACTIVE" button. This sets the profile to be the one, which config the game will read on startup.
+
+
+## Adding a new organism
+To add a new organism, first make sure that you are on a profile that is not "Default". Create a new profile if no other profiles exist. Make sure the profile you want to add the new organism is selected in the dropdown menu.
+
+Click on the "ORGANISMS" tab below the profile bar to view the organism editor. It features a dropdown menu of all the organism currently in the profile. You can select any one of them, and make edits to their values, but to add a new organism, click on "ADD ORGANISM" button below the dropdown selector. Below the button appears a form, outlined by a dashed line, with empty values, which to fill according to what you want your organism to be.
+
+The fields are:
+- **Organism image**: PNG/JPEG/WebP file up to 5Mb in size, and 512x512 in dimension, the image organism will use in the game
+- **ID**: How the organism is referred to in the code itself. General practice is to have it be the organisms name, but in lowercase and spaces replaced bu underscores
+- **name**: The name of the organism that is displayed in the game itself
+- **texture**: how the texture is called in the code, is filled automatically when adding an image
+- **default_scale**: what size the organism is when it initially appears in the game
+- **growth types**: a list of the ways an organism displays how much HP it has, currently selectable are "grow" and "multiply". "Grow" makes the organism grow or shrink according to it's HP value, "multiply" makes duplicates of the organism appear around it if it's HP increases. You can select one or both depending what you want the organism to do
+- **offsetX**: Where the organism will appear  on the X(horizontal) axis relative to the center of the screen. Negative values shift to the left, positive to the right.
+- **offsetY**: Where the organism will appear  on the Y(vertical) axis relative to the center of the screen. Negative values shift up, positive down.
+- **description**: The description of the organism that appears on the information popup when it is clicked on with the cursor button
+- **wikilinks**: Section for links that appear below the description in the info popup below description (can be a link to any website, not just wikipedia). 
+
+Only ID and name are required to add the organism to the profile, but whithout an image, it won't function in the game. The image can of course be added later by selecting the organism from the dropdown menu.
+
+***Now that you have added the new organism, it won't automatically be added to the game.*** Make sure you click the "SAVE" button at the bottom, then navigate to the config tab by clicking "CONFIG" below the profile section. Then, click on the "SPAWN ORDER" tab. This shows a list of organism in the order they spawn in the game. At the bottom, there is a "Add organism" section. Click on it, and it shows a list of organism, that exist on the profile, but haven't yet been added to the spawn order. Select your new organism from there, and then use the arrow buttons on the left to set where in the order the new organism appears. After you are done, make sure to click the "SAVE" button on the bottom, so your changes are applied to the profile.
+
+Now the new organism should appear in the game.
