@@ -26,7 +26,7 @@ To add a new organism, first make sure that you are on a profile that is not "De
 Click on the "ORGANISMS" tab below the profile bar to view the organism editor. It features a dropdown menu of all the organism currently in the profile. You can select any one of them, and make edits to their values, but to add a new organism, click on "ADD ORGANISM" button below the dropdown selector. Below the button appears a form, outlined by a dashed line, with empty values, which to fill according to what you want your organism to be. You can also click "Cancel" to get rid of the form.
 
 The fields are:
-- **Organism image**: PNG/JPEG/WebP file up to 5Mb in size, and 512x512 in dimension, the image organism will use in the game
+- **Organism image**: PNG/JPEG/WebP file up to 5Mb in size, and 512x512 in dimension, the image organism will use in the game. A PNG with a transparent backroung is ideal.
 - **ID**: How the organism is referred to in the code itself. General practice is to have it be the organisms name, but in lowercase and spaces replaced by underscores
 - **name**: The name of the organism that is displayed in the game itself
 - **texture**: how the texture is called in the code, is filled automatically when adding an image
