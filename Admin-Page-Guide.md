@@ -3,6 +3,15 @@ A quick note:
 - Profiles are a set of configs, organisms and their relations that the game reads from the server on startup
 - The default profile is read-only, and no changes can be made to it
 
+## Accessing the admin page
+You can get to the admin page by adding /admin after the game url.
+
+- In prod: https://eliopeli-prod.ext.ocp-prod-0.k8s.it.helsinki.fi/admin
+- In staging: https://eliopeli-staging.ext.ocp-test-0.k8s.it.helsinki.fi/admin
+- If running locally: http://localhost:5173/admin
+
+Log in to the admin page using your password
+
 ## Creating a new profile
 If you want to make edits to the games configuration, you must first create a new profile. To do so, click the "ADD PROFILE" button on the top left of the screen. Below the profile selector appears a new field, where you can enter the name of the profile. By default, the profiles will be copies of the default profile. If you want to create a copy of a different profile, select that profile, click add profile, and check the "Clone Current" checkbox, to make a copy of that profile.
 
