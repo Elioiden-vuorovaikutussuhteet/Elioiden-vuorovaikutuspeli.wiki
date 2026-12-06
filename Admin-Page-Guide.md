@@ -34,6 +34,13 @@ Only ID and name are required to add the organism to the profile, but whithout a
 
 Now the new organism should appear in the game.
 
+## Deleting an organism
+
+To delete an organism, select the organism you want to delete from the organism dropdown menu in the organism tab. Then click the red "DELETE ORGANIMS" button below the organisms details, above the Outgoing relations section. Confirm the delete and then save your changes at the bottom. All the relations associated with the organism are also automatically deleted, so you won't have to remove then from under other organisms.
+
+#### NOTE!
+After deleting the organism, you have to move to the "CONFIG" tab and remove the organism from the "SPAWN ORDER" tab under it. The organism should be highlighted in red. Click the x on the right to remove it from the spawn order. After removing the organism click "SAVE" to make sure the new spawn order is saved. Forgetting to remove the organism from the spawn order will cause the game progression to break since it will try to spawn an organism that doesn't exist.
+
 ## Adding relations
 First make sure you are not on the "Default" profile. Then navigate to "ORGANISMS" tab using the button below the profile section. The relations are stored are in a way, where each organism contains it's outgoing relations under it( e.g. a positive relation from Acacia to AMF is under Acacia, and vice versa positive relation from AMF to Acacia is under AMF). Another thing to note is that currently only one relation from an organism A can exist to organism B (This means that from acacia, having both a positive and a negative relation/arrow simultaneously to AMF is not possible).
 
