@@ -2,6 +2,8 @@
 A quick note:
 - Profiles are a set of configs, organisms and their relations that the game reads from the server on startup
 - The default profile is read-only, and no changes can be made to it
+- The game reads the values from one profile, designated the active profile ((Active) next to the name in dropdown).
+- To set a profile to be the active profile, select the profile and click the "SET ACTIVE" button.
 
 ## Accessing the admin page
 You can get to the admin page by adding /admin after the game url.
