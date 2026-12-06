@@ -14,11 +14,11 @@ To have your edits affect the game, make sure the profile you want to take effec
 ## Adding a new organism
 To add a new organism, first make sure that you are on a profile that is not "Default". Create a new profile if no other profiles exist. Make sure the profile you want to add the new organism is selected in the dropdown menu.
 
-Click on the "ORGANISMS" tab below the profile bar to view the organism editor. It features a dropdown menu of all the organism currently in the profile. You can select any one of them, and make edits to their values, but to add a new organism, click on "ADD ORGANISM" button below the dropdown selector. Below the button appears a form, outlined by a dashed line, with empty values, which to fill according to what you want your organism to be.
+Click on the "ORGANISMS" tab below the profile bar to view the organism editor. It features a dropdown menu of all the organism currently in the profile. You can select any one of them, and make edits to their values, but to add a new organism, click on "ADD ORGANISM" button below the dropdown selector. Below the button appears a form, outlined by a dashed line, with empty values, which to fill according to what you want your organism to be. You can also click "Cancel" to get rid of the form.
 
 The fields are:
 - **Organism image**: PNG/JPEG/WebP file up to 5Mb in size, and 512x512 in dimension, the image organism will use in the game
-- **ID**: How the organism is referred to in the code itself. General practice is to have it be the organisms name, but in lowercase and spaces replaced bu underscores
+- **ID**: How the organism is referred to in the code itself. General practice is to have it be the organisms name, but in lowercase and spaces replaced by underscores
 - **name**: The name of the organism that is displayed in the game itself
 - **texture**: how the texture is called in the code, is filled automatically when adding an image
 - **default_scale**: what size the organism is when it initially appears in the game
@@ -33,3 +33,22 @@ Only ID and name are required to add the organism to the profile, but whithout a
 ***Now that you have added the new organism, it won't automatically be added to the game.*** Make sure you click the "SAVE" button at the bottom, then navigate to the config tab by clicking "CONFIG" below the profile section. Then, click on the "SPAWN ORDER" tab. This shows a list of organism in the order they spawn in the game. At the bottom, there is a "Add organism" section. Click on it, and it shows a list of organism, that exist on the profile, but haven't yet been added to the spawn order. Select your new organism from there, and then use the arrow buttons on the left to set where in the order the new organism appears. After you are done, make sure to click the "SAVE" button on the bottom, so your changes are applied to the profile.
 
 Now the new organism should appear in the game.
+
+## Adding relations
+First make sure you are not on the "Default" profile. Then navigate to "ORGANISMS" tab using the button below the profile section. The relations are stored are in a way, where each organism contains it's outgoing relations under it( e.g. a positive relation from Acacia to AMF is under Acacia, and vice versa positive relation from AMF to Acacia is under AMF). Another thing to note is that currently only one relation from an organism A can exist to organism B (This means that from acacia, having both a positive and a negative relation/arrow simultaneously to AMF is not possible).
+
+To add a new relation, select the organism you want to the origin of the relation from the dropdown selector, and then scroll down until you see the "ADD RELATION" under the outgoing relations section. Pressing this shows a new form for adding a relation, surrounded by dashed lines. The fields of the form are as follows:
+
+- **Source**: The source of the relation. Cannot be changed and is the current selected organism.
+- **Target**: What organism the relation goes to. Clicking it opens a list of available organisms.
+- **Value**: Whether the relation is positive or negative. Select either 1 for positive or -1 for negative. While the value 0 is also available, it isn't currently supported, and selecting it will break the progress of the game, since you can't draw a neutral relation.
+- **Mult**: How strong the relation is. Defaults to 1. Higher values mean the HP changes applied through this relation are higher, and lower values mean the HP changes are smaller.
+
+Popup Text:
+- **Title**: The title of the popup text that appears in the infobox when the relation is drawn or when the relation is clicked with the cursor tool
+- **Relation**: What type of relation it is. Generally either "Symbiotic" or "Competitive". Is shown in the infobox
+- **Description**: Description of the relation. Appears in the popup infobox.
+
+Only the target and value are needed to be set when adding a relation.
+
+After you have filled the fields you want to, click the "ADD" button. Then, make sure to scroll down and click the save button to save your changes.
