@@ -88,6 +88,7 @@ Contains options for the behaviour of the camera
 
 minZoom:
 - how far out the camera can be zoomed
+
 maxZoom:
 - how far in the camera can be zoomed
 
@@ -99,10 +100,13 @@ Options for the glow around organisms
 
 positiveGlow:
 - glow around the organism when HP goes up
+
 negativeGlow:
 - glow around the organism when HP goes down
+
 whiteGlow:
 - secondary color for glow in HP changes
+
 outerOuterStrenght and innerOuterStrenght:
 - How large/strong the glow is
 
