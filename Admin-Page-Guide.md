@@ -174,3 +174,12 @@ scaleMultiplier:
 
 breakPointFactor:
 - How much the breakpoint is multiplied after each duplicate. Higher values make subsequent duplicates require more and more HP to appear.
+
+### Score
+Options related to the score scene. Most important being
+
+gainAmount:
+- How many points for a correct arrow
+
+defaultLoseAmount:
+- How many points are lost for a wrong arrow
