@@ -70,3 +70,7 @@ Popup Text:
 Only the target and value are needed to be set when adding a relation.
 
 After you have filled the fields you want to, click the "ADD" button. Then, make sure to scroll down and click the save button to save your changes.
+
+## Config section
+
+The config section contains many different sections and different variables. It is not recommended to edit a good chunk of these variables, since they can and will break the game if edited. Below are listed some values, that a user might want to change however.
