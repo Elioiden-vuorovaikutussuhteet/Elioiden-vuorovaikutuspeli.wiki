@@ -74,3 +74,103 @@ After you have filled the fields you want to, click the "ADD" button. Then, make
 ## Config section
 
 The config section contains many different sections and different variables. It is not recommended to edit a good chunk of these variables, since they can and will break the game if edited. Below are listed some values, that a user might want to change however.
+
+### Sections and main values
+
+#### Game
+Contains config options for the main phaser game initialization.
+
+BackgroundColor:
+- The color of the games background
+
+### Camera:
+Contains options for the behaviour of the camera
+
+minZoom:
+- how far out the camera can be zoomed
+maxZoom:
+- how far in the camera can be zoomed
+
+### Force Layout
+Options for the force physics of the game (organism and arrows pushing each other)
+
+### Glow
+Options for the glow around organisms
+
+positiveGlow:
+- glow around the organism when HP goes up
+negativeGlow:
+- glow around the organism when HP goes down
+whiteGlow:
+- secondary color for glow in HP changes
+outerOuterStrenght and innerOuterStrenght:
+- How large/strong the glow is
+
+Rest of the configs touch the animation of the glow (how it grows slightly) and should not be touched.
+
+### Pulse speed
+How fast the pulse moves. This should be your primary place for changing the pulse speed.
+Slow, normal and fast are multipliers to the speeds found in interaction sections pulseWaitTime and UI sections Permanent Arrows pulseDuration values. Higher values mean slower pulse time.
+
+### Spawn order
+What order the organisms appear in the game. First in the list appears at the start, second a few moments later. Subsequent organisms appear as arrows are correctly drawn. Change the order with the arrows on the right, or remove with the x. Add a new organism to the order from the section at the bottom.
+
+### Random Events
+Contains the chances and wait times between different random events
+
+checkIntervalMs:
+- Time between rolling a chance of a new random event happening in ms. By default 30000 or 30s. This means every 30s a chance for a new random event to happen is rolled.
+
+spawnChance:
+- The odds of random event happening when the game rolls for it. Input values between 0(never happen) and 1(a random event happens everytime it is rolled for)
+
+maxEventsPerGame:
+- How many random events can happen in a game, until they stop appearing altogether
+
+### Interaction
+Contains options for the behaviour of the pulse.
+
+pulseWaitTime:
+- Time how long between applying the HP changes of the different depth groups of the organism collected using BFS algorithm. Should be linked with UI sections Permanent Arrows pulseDuration value to avoid a mismatch between the animation going through an arrow and HP change applying to an organism. Should not be the primary place to change pulses speed, rather that being the PulseSpeed section
+
+initialBaseHealthChange:
+- When an arrow is drawn, this is the value that gets multiplied by the originatin organisms total healt and the multiplier of the relation, before applying it to the target organisms HP.
+
+hpNormalisationDivisor:
+- The divisor that makes makes the higher HP values of the origin organism less drastic when the HP grows larger to prevent drastically inflating HP changes
+
+### Organism
+Options for the organism entity. All organisms share these values.
+
+initialHp:
+- Amount of HP that the organisms start with.
+
+initialBreakpoint:
+- Breakpoint controls how easily new organisms appear when they multiply
+
+debugHealth:
+- toggling shows the healthchanges that the organism receives. Should not be activated on production.
+
+selectEvent:
+- Not to be touched. How the event is referred in code
+
+**hoverGlow:**
+This section has options for the glow when hovering over the organism with a mouse. Only the first 4 should be touched.
+
+**hoverGlow:**
+This section has options for the glow when clicking the hint button. Only the first 4 should be touched.
+
+**nameText:**
+Font options for the text that appears under the organism
+
+**scaleTween:**
+Options for the animation that scales the organisms size
+
+** duplicates:**
+Options for the duplicates that appear around the organism
+
+scaleMultiplier:
+- How large the duplicates are relative to the main organism
+
+breakPointFactor:
+- How much the breakpoint is multiplied after each duplicate. Higher values make subsequent duplicates require more and more HP to appear.
