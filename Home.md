@@ -1,4 +1,4 @@
-## Biolink/Biogame/Friends or foes/Creatures game/Creatures link/Creature chaos
+## Eliöpeli / BioChaos
 
 
 ## Quick Links
