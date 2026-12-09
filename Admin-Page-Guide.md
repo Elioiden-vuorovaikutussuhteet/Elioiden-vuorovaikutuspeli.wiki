@@ -170,7 +170,7 @@ Font options for the text that appears under the organism
 **scaleTween:**
 Options for the animation that scales the organisms size
 
-** duplicates:**
+**duplicates:**
 Options for the duplicates that appear around the organism
 
 scaleMultiplier:
