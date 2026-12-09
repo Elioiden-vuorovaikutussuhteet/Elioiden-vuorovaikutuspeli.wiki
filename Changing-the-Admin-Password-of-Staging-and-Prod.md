@@ -58,9 +58,12 @@ finally {
 ```
 - this should give a password prompt and then sets it as the secret hash in openshift
 
+Don't include < or > in the following commands when replacing them with your own values
+
+
 #### - Alternatively you can just generate the hash with
 ```bash
-node -e "require('bcrypt').hash(your_password, 10).then(console.log)"
+node -e "require('bcrypt').hash(<your_password>, 10).then(console.log)"
 ``` 
 - then copy it from the terminal into
 ```bash
